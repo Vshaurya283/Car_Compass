@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Car image unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172a42"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#42d4c0"/><stop offset="1" stop-color="#188b86"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="520" cy="64" r="2" fill="#fff" opacity=".4"/><circle cx="115" cy="91" r="2" fill="#fff" opacity=".35"/><circle cx="203" cy="54" r="1.5" fill="#fff" opacity=".5"/>
+  <path d="M116 218h34l31-54c8-14 19-21 37-23l130-9c24-2 42 5 59 21l57 54 39 8c17 4 27 18 27 36v24H111v-33c0-15 3-24 5-24z" fill="url(#body)"/>
+  <path d="M225 151l-37 64h146v-75l-115 8c-10 1-17 2-22 3zm126-12v76h119l-51-49c-14-14-27-20-47-20z" fill="#c7f7f0" opacity=".8"/>
+  <path d="M141 218h389" stroke="#b8fff4" stroke-width="5" opacity=".55"/>
+  <circle cx="205" cy="279" r="36" fill="#0a111d"/><circle cx="205" cy="279" r="18" fill="#8293a8"/><circle cx="205" cy="279" r="7" fill="#dce5ef"/>
+  <circle cx="455" cy="279" r="36" fill="#0a111d"/><circle cx="455" cy="279" r="18" fill="#8293a8"/><circle cx="455" cy="279" r="7" fill="#dce5ef"/>
+  <text x="320" y="334" fill="#9cabc0" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">Vehicle photo unavailable</text>
+</svg>
