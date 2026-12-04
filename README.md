@@ -40,7 +40,7 @@ Each selected metric is rescaled across the chosen cars. A score of 10 means bet
 
 - `app.py` — survey, catalog filtering, local photo display, comparison, and ranking
 - `indian_cars_catalog.csv` — local India car catalog
-- `images/` — car-ID-named JPGs, source credits, and photo notes
+- `images, images2, images3` — car-ID-named JPGs, source credits, and photo notes
 - `vehicle_catalog_template.csv` — import-format guide
 - `car_placeholder.svg` — fallback when no photo is available
 - `requirements.txt` — Python dependencies
